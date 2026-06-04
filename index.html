@@ -29,7 +29,7 @@
         /* Continuous global background with maximum performance, contrast, and subtle parallax scrolling */
         body {
             font-family: 'Inter', sans-serif;
-            background-image: linear-gradient(135deg, rgba(13, 13, 13, 0.95) 0%, rgba(20, 20, 20, 0.90) 100%), 
+            background-image: linear-gradient(135deg, rgba(13, 13, 13, 0.96) 0%, rgba(20, 20, 20, 0.93) 100%), 
                               url('https://images.unsplash.com/photo-1522071820081-009f0129c71c?ixlib=rb-4.0.3&auto=format&fit=crop&w=2000&q=80');
             background-size: cover;
             background-position: center;
@@ -90,8 +90,8 @@
             transition: border-color 0.4s ease, background 0.4s ease, transform 0.4s cubic-bezier(0.16, 1, 0.3, 1);
         }
 
-        /* Interactive Particle Network Background Placement */
-        #network-canvas {
+        /* Generative Flow Field Background Placement */
+        #flow-canvas {
             position: fixed;
             top: 0;
             left: 0;
@@ -99,7 +99,7 @@
             height: 100%;
             pointer-events: none; /* Allows user to click buttons beneath canvas */
             z-index: 1; /* Sits directly above background, below the content */
-            opacity: 0.65;
+            opacity: 0.55;
         }
 
         .relative-content {
@@ -174,15 +174,17 @@
 </head>
 <body class="antialiased">
 
-    <!-- Interactive Canvas Layer for Digital Growth Mechanics -->
-    <canvas id="network-canvas"></canvas>
+    <!-- Interactive Generative Flow-Field Canvas Layer representing data structuring -->
+    <canvas id="flow-canvas"></canvas>
 
     <div class="relative-content">
         <!-- Navigation bar -->
         <nav class="fixed w-full bg-brand-dark/80 backdrop-blur-md z-40 border-b border-white/10 transition-all duration-500" id="navbar">
             <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
                 <div class="flex justify-between items-center h-20">
-                    <div class="flex-shrink-0 flex items-center">
+                    <!-- Brand Lockup: Logo Mark + Logo Type -->
+                    <div class="flex-shrink-0 flex items-center cursor-pointer group">
+                        <img src="Gemini_Generated_Image_5kzm515kzm515kzm-removebg-preview.png" alt="JG Logo Mark" class="h-10 w-auto object-contain mr-3 transition-transform duration-500 group-hover:scale-110 drop-shadow-lg">
                         <span class="font-heading font-bold text-xl tracking-tight text-white">
                             JEBHOY <span class="gold-accent">GIPALA</span>
                         </span>
@@ -190,6 +192,7 @@
                     <div class="hidden md:flex space-x-8 items-center">
                         <a href="#approach" class="text-gray-300 hover:text-brand-gold transition-colors text-sm font-medium tracking-wide">Approach</a>
                         <a href="#philosophy" class="text-gray-300 hover:text-brand-gold transition-colors text-sm font-medium tracking-wide">Philosophy</a>
+                        <a href="#track-record" class="text-gray-300 hover:text-brand-gold transition-colors text-sm font-medium tracking-wide">Track Record</a>
                         <button onclick="openPopup()" class="btn-primary px-6 py-2 rounded text-sm font-semibold tracking-wide shadow-sm">
                             Schedule Consultation
                         </button>
@@ -198,11 +201,11 @@
             </div>
         </nav>
 
-        <section class="relative pt-32 pb-20 lg:pt-48 lg:pb-32 overflow-hidden">
+        <section class="relative pt-32 pb-20 lg:pt-48 lg:pb-32 overflow-hidden" id="approach">
             <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 relative z-10">
                 <div class="grid grid-cols-1 lg:grid-cols-2 gap-12 items-center">
                     
-                    <!-- Text Content (Transparent glass panel to reveal animated layout below) -->
+                    <!-- Text Content (Transparent glass panel to reveal animated flow field below) -->
                     <div class="max-w-2xl glass-panel p-8 md:p-10 rounded-2xl shadow-2xl hover:border-brand-gold/30 reveal active">
                         <div class="inline-block border border-brand-gold/50 rounded-full px-4 py-1 mb-6 bg-brand-gold/10 backdrop-blur-sm">
                             <span class="text-brand-gold text-xs font-bold tracking-widest uppercase drop-shadow-md">Digital Growth Architect</span>
@@ -232,7 +235,7 @@
                     
                     <!-- Professional Speaking Engagement Portrait Frame -->
                     <div class="flex relative lg:h-[600px] items-center justify-center w-full mt-10 lg:mt-0 reveal active" style="transition-delay: 200ms;">
-                        <!-- Decorative glowing/translucent accent panels behind your professional picture -->
+                        <!-- Decorative glowing/translucent accent panels behind professional picture -->
                         <div class="absolute inset-0 bg-white/5 backdrop-blur-sm rounded-3xl transform rotate-3 scale-105 border border-white/10 shadow-sm"></div>
                         <div class="absolute inset-0 bg-brand-gold/10 rounded-3xl transform -rotate-2 border border-brand-gold/25"></div>
                         
@@ -240,7 +243,7 @@
                         <div class="relative z-10 w-full max-w-md mx-auto aspect-[3/4] bg-neutral-900 rounded-2xl overflow-hidden shadow-2xl border border-white/10 group">
                             <img src="ChatGPT Image May 30, 2026, 12_43_27 PM.png" alt="Jebhoy Gipala presenting at a conference" class="w-full h-full object-cover object-top transition-transform duration-700 group-hover:scale-105">
                             
-                            <!-- Premium Identity Text overlay placed bottom-center of your speaker photo -->
+                            <!-- Premium Identity Text overlay placed bottom-center of speaker photo -->
                             <div class="absolute bottom-0 inset-x-0 bg-gradient-to-t from-black via-black/95 to-transparent pt-24 pb-6 px-6 border-t border-brand-gold/20">
                                 <p class="text-brand-gold text-xs font-bold tracking-widest uppercase mb-1 drop-shadow-md">Keynote Speaker & Architect</p>
                                 <p class="font-heading font-bold text-white text-2xl drop-shadow-lg">Jebhoy Gipala</p>
@@ -326,6 +329,154 @@
                         </p>
                     </div>
 
+                </div>
+            </div>
+        </section>
+
+        <!-- Track Record & Proof Points Section (Integrated from User's Verified Resume) -->
+        <section id="track-record" class="py-24 relative overflow-hidden border-t border-white/10">
+            <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 relative z-10">
+                <div class="text-center mb-16 reveal">
+                    <h2 class="text-sm font-bold text-brand-gold tracking-widest uppercase mb-3">OPERATIONAL LEGACY</h2>
+                    <h3 class="text-3xl md:text-4xl font-bold text-white tracking-tight">ENGINEERING IN ACTION: PROOF POINTS</h3>
+                    <p class="mt-4 text-gray-300 max-w-2xl mx-auto">A documented track record of applying automated frameworks, operational intelligence, and systems auditing across industrial and administrative frontiers.</p>
+                </div>
+
+                <div class="grid grid-cols-1 lg:grid-cols-12 gap-8 items-start">
+                    
+                    <!-- Left Column: Academic & Technical Base -->
+                    <div class="lg:col-span-4 space-y-6 reveal">
+                        <!-- Education Card -->
+                        <div class="glass-panel p-6 rounded-xl border border-white/10 relative overflow-hidden group">
+                            <div class="absolute -right-8 -top-8 w-24 h-24 bg-brand-gold/5 rounded-full blur-xl group-hover:bg-brand-gold/10 transition-all duration-300"></div>
+                            <span class="text-[10px] uppercase font-bold text-brand-gold tracking-wider">Academic Foundation</span>
+                            <h4 class="text-lg font-bold text-white mt-1 mb-3">Information Science</h4>
+                            <p class="text-sm text-gray-400 font-semibold mb-1">Surigao State College of Technology</p>
+                            <p class="text-xs text-brand-gold uppercase tracking-wider font-medium mb-4">BS Information Science (BSIS) Program</p>
+                            <p class="text-sm text-gray-300 leading-relaxed">
+                                Formally trained in relational data structures, system architecture analysis, and transactional information retrieval mechanics.
+                            </p>
+                        </div>
+
+                        <!-- Core Technical Core Attributes -->
+                        <div class="glass-panel p-6 rounded-xl border border-white/10">
+                            <h4 class="text-sm font-bold text-white tracking-widest uppercase mb-4 pb-2 border-b border-white/10">Core Capabilities</h4>
+                            <div class="space-y-3">
+                                <div>
+                                    <div class="flex justify-between text-xs font-semibold text-gray-300 mb-1">
+                                        <span>Automated Data Analytics & Audits</span>
+                                        <span>95%</span>
+                                    </div>
+                                    <div class="w-full bg-white/5 rounded-full h-1.5 overflow-hidden">
+                                        <div class="bg-brand-gold h-full rounded-full" style="width: 95%"></div>
+                                    </div>
+                                </div>
+                                <div>
+                                    <div class="flex justify-between text-xs font-semibold text-gray-300 mb-1">
+                                        <span>Operations & Crew Optimization</span>
+                                        <span>90%</span>
+                                    </div>
+                                    <div class="w-full bg-white/5 rounded-full h-1.5 overflow-hidden">
+                                        <div class="bg-brand-gold h-full rounded-full" style="width: 90%"></div>
+                                    </div>
+                                </div>
+                                <div>
+                                    <div class="flex justify-between text-xs font-semibold text-gray-300 mb-1">
+                                        <span>System QA & Compliance Auditing</span>
+                                        <span>92%</span>
+                                    </div>
+                                    <div class="w-full bg-white/5 rounded-full h-1.5 overflow-hidden">
+                                        <div class="bg-brand-gold h-full rounded-full" style="width: 92%"></div>
+                                    </div>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+
+                    <!-- Right Column: Case Studies Timeline -->
+                    <div class="lg:col-span-8 space-y-6 reveal" style="transition-delay: 200ms;">
+                        
+                        <!-- Case Study 1: PGMC -->
+                        <div class="glass-panel p-8 rounded-xl border border-white/10 relative hover:border-brand-gold/30 transition-all duration-300">
+                            <div class="flex flex-col md:flex-row justify-between items-start md:items-center gap-2 mb-4 border-b border-white/10 pb-4">
+                                <div>
+                                    <span class="text-xs font-bold text-brand-gold tracking-widest uppercase">Platinum Group Metals Corp (PGMC)</span>
+                                    <h4 class="text-xl font-heading font-bold text-white mt-1">Resource Optimization & System Auditing</h4>
+                                </div>
+                                <span class="bg-brand-gold/10 text-brand-gold border border-brand-gold/30 text-xs font-semibold px-3 py-1 rounded">Fuel Systems Analyst</span>
+                            </div>
+                            <p class="text-sm text-gray-300 leading-relaxed mb-4">
+                                Engineered daily audit controls and programmatic calculations on industrial operations. Extracted operational telemetry and constructed key analytical structures to minimize system waste:
+                            </p>
+                            <ul class="text-xs text-gray-400 space-y-2 list-none pl-0">
+                                <li class="flex items-start gap-2">
+                                    <span class="text-brand-gold">▪</span>
+                                    <span>Formulated structured spreadsheets to generate automated daily, weekly, and monthly fuel consumption reports for tax compliance, internal audits, and enterprise-level ESG alignment.</span>
+                                </li>
+                                <li class="flex items-start gap-2">
+                                    <span class="text-brand-gold">▪</span>
+                                    <span>Analyzed tracking logs to reveal structural inefficiencies, optimize physical operational routing vectors, and scheduled preventive vehicle logistics.</span>
+                                </li>
+                                <li class="flex items-start gap-2">
+                                    <span class="text-brand-gold">▪</span>
+                                    <span>Identified system leakage anomalies, excessive machine idling, and velocity breaches to protect major operational capital.</span>
+                                </li>
+                            </ul>
+                        </div>
+
+                        <!-- Case Study 2: Trigene Construction -->
+                        <div class="glass-panel p-8 rounded-xl border border-white/10 relative hover:border-brand-gold/30 transition-all duration-300">
+                            <div class="flex flex-col md:flex-row justify-between items-start md:items-center gap-2 mb-4 border-b border-white/10 pb-4">
+                                <div>
+                                    <span class="text-xs font-bold text-brand-gold tracking-widest uppercase">Trigene Construction & Architects</span>
+                                    <h4 class="text-xl font-heading font-bold text-white mt-1">System Quality Assurance & Compliance</h4>
+                                </div>
+                                <span class="bg-brand-gold/10 text-brand-gold border border-brand-gold/30 text-xs font-semibold px-3 py-1 rounded">Systems QA Checker</span>
+                            </div>
+                            <p class="text-sm text-gray-300 leading-relaxed mb-4">
+                                Directed physical architectural testing parameters, maintaining maximum conformity with strict design blue-prints:
+                            </p>
+                            <ul class="text-xs text-gray-400 space-y-2 list-none pl-0">
+                                <li class="flex items-start gap-2">
+                                    <span class="text-brand-gold">▪</span>
+                                    <span>Conducted rigorous compliance testing procedures to confirm material structural integrity prior to integration.</span>
+                                </li>
+                                <li class="flex items-start gap-2">
+                                    <span class="text-brand-gold">▪</span>
+                                    <span>Author of Detailed Progress Reports (DPR), creating objective data records with physical and photographic documentation of anomalies.</span>
+                                </li>
+                                <li class="flex items-start gap-2">
+                                    <span class="text-brand-gold">▪</span>
+                                    <span>Isolated structural abnormalities immediately, issuing preventive corrective workflows to eliminate late-stage operational failure.</span>
+                                </li>
+                            </ul>
+                        </div>
+
+                        <!-- Case Study 3: Toms Hub -->
+                        <div class="glass-panel p-8 rounded-xl border border-white/10 relative hover:border-brand-gold/30 transition-all duration-300">
+                            <div class="flex flex-col md:flex-row justify-between items-start md:items-center gap-2 mb-4 border-b border-white/10 pb-4">
+                                <div>
+                                    <span class="text-xs font-bold text-brand-gold tracking-widest uppercase">Toms Karaoke Hub</span>
+                                    <h4 class="text-xl font-heading font-bold text-white mt-1">Operational Scalability & Supervisory Control</h4>
+                                </div>
+                                <span class="bg-brand-gold/10 text-brand-gold border border-brand-gold/30 text-xs font-semibold px-3 py-1 rounded">Operational Supervisor</span>
+                            </div>
+                            <p class="text-sm text-gray-300 leading-relaxed mb-4">
+                                Oversaw day-to-day operations and team logistics to ensure perfect conformity with corporate guidelines:
+                            </p>
+                            <ul class="text-xs text-gray-400 space-y-2 list-none pl-0">
+                                <li class="flex items-start gap-2">
+                                    <span class="text-brand-gold">▪</span>
+                                    <span>Executed operational audits to monitor transaction safety, and coordinated with engineers to solve systemic facilities production friction.</span>
+                                </li>
+                                <li class="flex items-start gap-2">
+                                    <span class="text-brand-gold">▪</span>
+                                    <span>Recruited, trained, and managed frontline personnel, establishing performance milestones that maintained high operational continuity.</span>
+                                </li>
+                            </ul>
+                        </div>
+
+                    </div>
                 </div>
             </div>
         </section>
@@ -434,17 +585,24 @@
         <footer class="bg-brand-dark border-t border-white/10 py-12 text-gray-500 text-sm">
             <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 flex flex-col md:flex-row justify-between items-center gap-8">
                 <!-- Brand Identity & Slogan -->
-                <div class="text-center md:text-left">
-                    <div class="font-heading font-bold text-lg text-white mb-2">
-                        JEBHOY <span class="gold-accent">GIPALA</span>
+                <div class="text-center md:text-left flex flex-col items-center md:items-start">
+                    <div class="flex items-center gap-2 mb-2">
+                        <img src="Gemini_Generated_Image_5kzm515kzm515kzm-removebg-preview.png" alt="JG Logo Mark" class="h-7 w-auto object-contain opacity-90">
+                        <div class="font-heading font-bold text-lg text-white">
+                            JEBHOY <span class="gold-accent">GIPALA</span>
+                        </div>
                     </div>
-                    <p class="text-xs text-gray-400 max-w-xs leading-relaxed">
+                    <p class="text-xs text-gray-400 max-w-xs leading-relaxed mt-1">
                         Engineering self-optimizing growth engines for modern, high-velocity enterprises.
+                    </p>
+                    <!-- Physical coordinates from resume -->
+                    <p class="text-[11px] text-gray-500 mt-3">
+                        Bagong Silang 2-A., Brgy. Washington, Surigao City, Philippines
                     </p>
                 </div>
 
                 <!-- Executively Styled Interactive Social Coordinates -->
-                <div class="flex flex-col items-center gap-4">
+                <div class="flex flex-col items-center gap-3">
                     <span class="text-[10px] text-gray-400 font-bold uppercase tracking-widest">Connect with Jebhoy</span>
                     <div class="flex items-center gap-5">
                         <!-- Facebook -->
@@ -477,13 +635,14 @@
                 </div>
 
                 <!-- Copyright Coordinates & Regulatory Links -->
-                <div class="text-center md:text-right flex flex-col gap-2">
+                <div class="text-center md:text-right flex flex-col gap-1.5">
                     <p class="text-xs">
                         &copy; <span id="year"></span> Jebhoy Gipala. All rights reserved.
                     </p>
-                    <div class="text-xs flex justify-center md:justify-end gap-4 text-gray-500">
-                        <a href="#" class="hover:text-white transition-colors duration-300">Privacy Policy</a>
-                        <a href="#" class="hover:text-white transition-colors duration-300">Terms of Service</a>
+                    <div class="text-[11px] text-gray-500 flex flex-col md:flex-row md:justify-end gap-1 md:gap-3 leading-tight">
+                        <a href="mailto:jhebsyysbehj@gmail.com" class="hover:text-white transition-colors duration-300">Email: jhebsyysbehj@gmail.com</a>
+                        <span class="hidden md:inline text-white/20">|</span>
+                        <a href="tel:09319806874" class="hover:text-white transition-colors duration-300">Cell: 09319806874</a>
                     </div>
                 </div>
             </div>
@@ -571,147 +730,129 @@
         document.querySelectorAll('.reveal').forEach(el => observer.observe(el));
 
 
-        // --- High-End Interactive Canvas Data Network Simulation ---
-        const canvas = document.getElementById('network-canvas');
+        // --- High-Performance Generative Trigonometric Flow-Field Canvas ---
+        const canvas = document.getElementById('flow-canvas');
         const ctx = canvas.getContext('2d');
 
         let particles = [];
         const mouse = {
-            x: null,
-            y: null,
-            radius: 140 // Interactive bubble radius around mouse
+            x: undefined,
+            y: undefined,
+            radius: 180, // Mouse gravitational radius
+            active: false
         };
 
-        // Resize Canvas dynamically based on screen specs
+        // Adapt canvas scale seamlessly
         function resizeCanvas() {
             canvas.width = window.innerWidth;
             canvas.height = window.innerHeight;
             initParticles();
         }
 
-        // Particle Constructor
-        class Particle {
-            constructor(x, y, dx, dy, size) {
-                this.x = x;
-                this.y = y;
-                this.dx = dx;
-                this.dy = dy;
-                this.size = size;
-                this.baseSize = size;
+        // Mathematical Agent particle
+        class ParticleAgent {
+            constructor() {
+                this.reset();
             }
 
-            draw() {
-                ctx.beginPath();
-                ctx.arc(this.x, this.y, this.size, 0, Math.PI * 2, false);
-                // Gold particles with random white accents
-                if (Math.random() > 0.85) {
-                    ctx.fillStyle = 'rgba(255, 255, 255, 0.45)';
-                } else {
-                    ctx.fillStyle = 'rgba(212, 175, 55, 0.35)';
-                }
-                ctx.fill();
+            reset() {
+                this.x = Math.random() * canvas.width;
+                this.y = Math.random() * canvas.height;
+                this.speed = Math.random() * 0.8 + 0.3;
+                this.angle = Math.random() * Math.PI * 2;
+                this.color = Math.random() > 0.88 ? 'rgba(255, 255, 255, 0.45)' : 'rgba(212, 175, 55, 0.22)';
+                this.history = [];
+                this.maxHistory = Math.floor(Math.random() * 20) + 15;
             }
 
             update() {
-                // Bounce mechanics off viewport edges
-                if (this.x > canvas.width || this.x < 0) this.dx = -this.dx;
-                if (this.y > canvas.height || this.y < 0) this.dy = -this.dy;
+                // Generate complex organic wind flows via trigonometric noise simulation
+                const noiseAngle = Math.sin(this.x * 0.005) * Math.cos(this.y * 0.005) * Math.PI * 2;
+                
+                // Merge base flow field vector with current trajectory
+                this.angle += (noiseAngle - this.angle) * 0.04;
 
-                this.x += this.dx;
-                this.y += this.dy;
+                // Interactive gravity coordinates around the visitor's cursor
+                if (mouse.active && mouse.x && mouse.y) {
+                    const dx = mouse.x - this.x;
+                    const dy = mouse.y - this.y;
+                    const distance = Math.sqrt(dx * dx + dy * dy);
 
-                // Micro interactive tracking relative to user cursor (CEOs can "push" growth metrics)
-                let xDist = mouse.x - this.x;
-                let yDist = mouse.y - this.y;
-                let distance = Math.sqrt(xDist * xDist + yDist * yDist);
-
-                if (distance < mouse.radius) {
-                    // Push particle gently away from cursor
-                    const forceDirectionX = xDist / distance;
-                    const forceDirectionY = yDist / distance;
-                    const maxForce = 2.5;
-                    const force = (mouse.radius - distance) / mouse.radius;
-                    const directionX = forceDirectionX * force * maxForce;
-                    const directionY = forceDirectionY * force * maxForce;
-
-                    this.x -= directionX;
-                    this.y -= directionY;
-                    this.size = this.baseSize * 1.5; // Slight pulse effect
-                } else {
-                    if (this.size > this.baseSize) {
-                        this.size -= 0.05;
+                    if (distance < mouse.radius) {
+                        // Bend trajectory and accelerate towards cursor
+                        const targetAngle = Math.atan2(dy, dx);
+                        this.angle += (targetAngle - this.angle) * 0.08;
+                        this.speed = Math.min(this.speed + 0.1, 2.5);
+                    } else {
+                        // Gradually normalize standard speed vector
+                        if (this.speed > 0.8) this.speed -= 0.03;
                     }
                 }
 
-                this.draw();
+                this.x += Math.cos(this.angle) * this.speed;
+                this.y += Math.sin(this.angle) * this.speed;
+
+                // Save coordinate steps to draw light trails
+                this.history.push({ x: this.x, y: this.y });
+                if (this.history.length > this.maxHistory) {
+                    this.history.shift();
+                }
+
+                // If element migrates off-screen, reset coordinates
+                if (this.x < 0 || this.x > canvas.width || this.y < 0 || this.y > canvas.height) {
+                    this.reset();
+                }
+            }
+
+            draw() {
+                if (this.history.length < 2) return;
+
+                ctx.beginPath();
+                ctx.moveTo(this.history[0].x, this.history[0].y);
+                for (let i = 1; i < this.history.length; i++) {
+                    ctx.lineTo(this.history[i].x, this.history[i].y);
+                }
+                ctx.strokeStyle = this.color;
+                ctx.lineWidth = 1;
+                ctx.stroke();
             }
         }
 
-        // Initialize node structures
         function initParticles() {
             particles = [];
-            // Optimize quantity based on viewport dimension limits (prevent performance bottlenecks)
-            const numberOfParticles = Math.min(Math.floor((canvas.width * canvas.height) / 16000), 75);
-            
-            for (let i = 0; i < numberOfParticles; i++) {
-                let size = Math.random() * 2 + 1;
-                let x = Math.random() * (canvas.width - size * 2) + size;
-                let y = Math.random() * (canvas.height - size * 2) + size;
-                let dx = (Math.random() - 0.5) * 0.4; // Very slow, elegant motion
-                let dy = (Math.random() - 0.5) * 0.4;
-
-                particles.push(new Particle(x, y, dx, dy, size));
+            // Dynamically scale agent count to prevent performance spikes on heavy corporate arrays
+            const totalAgents = Math.min(Math.floor((canvas.width * canvas.height) / 11000), 120);
+            for (let i = 0; i < totalAgents; i++) {
+                particles.push(new ParticleAgent());
             }
         }
 
-        // Draw connecting structural links between adjacent nodes
-        function connectNodes() {
-            let opacityValue = 1;
-            for (let a = 0; a < particles.length; a++) {
-                for (let b = a; b < particles.length; b++) {
-                    let distance = ((particles[a].x - particles[b].x) * (particles[a].x - particles[b].x))
-                                 + ((particles[a].y - particles[b].y) * (particles[a].y - particles[b].y));
-                    
-                    // Connection line length threshold
-                    const maxLinkDistance = (canvas.width / 8) * (canvas.height / 8);
-                    if (distance < maxLinkDistance) {
-                        opacityValue = 1 - (distance / maxLinkDistance);
-                        ctx.strokeStyle = `rgba(212, 175, 55, ${opacityValue * 0.12})`;
-                        ctx.lineWidth = 1;
-                        ctx.beginPath();
-                        ctx.moveTo(particles[a].x, particles[a].y);
-                        ctx.lineTo(particles[b].x, particles[b].y);
-                        ctx.stroke();
-                    }
-                }
-            }
-        }
-
-        // Continuous Animation Loop Execution
         function animateCanvas() {
-            ctx.clearRect(0, 0, canvas.width, canvas.height);
+            // Draw dark alpha fill instead of full clear to generate trailing motion effects
+            ctx.fillStyle = 'rgba(13, 13, 13, 0.08)';
+            ctx.fillRect(0, 0, canvas.width, canvas.height);
+
             for (let i = 0; i < particles.length; i++) {
                 particles[i].update();
+                particles[i].draw();
             }
-            connectNodes();
             requestAnimationFrame(animateCanvas);
         }
 
-        // Handle Pointer coordinate updates safely
+        // Listeners for cursor interaction
         window.addEventListener('mousemove', (e) => {
             mouse.x = e.clientX;
             mouse.y = e.clientY;
+            mouse.active = true;
         });
 
-        // Reset pointer coordinates when mouse leaves page view
         window.addEventListener('mouseleave', () => {
-            mouse.x = null;
-            mouse.y = null;
+            mouse.active = false;
         });
 
         window.addEventListener('resize', resizeCanvas);
 
-        // Core execution triggers
+        // Bootstrap visual operations on page load
         window.onload = function() {
             resizeCanvas();
             animateCanvas();
